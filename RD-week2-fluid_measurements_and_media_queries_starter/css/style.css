@@ -3,15 +3,10 @@ main {
 	margin: 0 auto;
     border: 3px solid black;
 	}
-.column {
-    width:30%;
-    display: inline-block;
-	float: left
-	margin-left:2%
-} 
+
 
 html, body {
-	background-color: #ffffff;
+	background-color: white;
 }
 body {
 	margin: 0;
@@ -32,3 +27,34 @@ h1, h2{
 	text-transform: uppercase;
 }
 
+@media screen and (min-width: 908px){
+
+.column {
+    width:30%;
+    display: inline-block;
+	float: left;
+	margin-left:2%
+} 
+
+}
+
+@media screen and (min-width: 360px){
+
+	html,body{
+		background-color: red;
+
+	}
+	
+}
+
+@media screen and (min-width: 700px){
+	html,body{
+		background-color: blue
+	}
+}
+
+@media screen and (min-width: 1000px){
+	html,body{
+		background-color: green
+	}
+}
