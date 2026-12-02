@@ -53,11 +53,16 @@ nav a{
 	}
 
 	section{
-	display:inline-block;
+	display:block;
 	width: 70%;
 	height:100vh;
 	overflow:auto;
 	}
+	
+	footer{
+		display:block;
+	}
+
 }
 
 
