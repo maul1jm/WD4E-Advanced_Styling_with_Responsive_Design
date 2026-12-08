@@ -61,3 +61,33 @@ nav ul li{
   width: 100%;
 }
 
+@media screen and (min-width: 772px){
+  .grid{
+    grid-template-columns: 45% 45%;
+    align-items: center;
+
+
+}
+}
+  
+@media screen and (min-width: 950px){
+  .grid img:nth-child(3n)  {
+      grid-column: 1 / span 2;
+
+}
+
+}
+
+@media screen and (min-width: 1000px){
+  .grid{
+      grid-template-columns: 1fr 1fr 1fr;
+      align-items: stretch;
+
+  }
+ 
+  .grid img:nth-child(3n)  {
+      grid-column: auto;
+
+}
+
+}
