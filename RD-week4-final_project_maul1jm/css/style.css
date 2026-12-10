@@ -96,7 +96,7 @@ html{
 
 }
 
-@media screen and (prefers-color-scheme: dark){
+@media (prefers-color-scheme: dark){
     
     figure{
         background: black;
