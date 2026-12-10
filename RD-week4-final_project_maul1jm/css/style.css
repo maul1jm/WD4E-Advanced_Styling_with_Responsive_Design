@@ -35,15 +35,54 @@ div img{
     margin:auto;
 }
 
+
 div{
-  display: inline-block;
-  width: 24%;
-  margin: 5px;
-  padding: 2px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
 }
 
+figcaption{
+    display: flex;
+    justify-content: center;
+}
+
+@media screen and (min-width:772px) {
+    
+    .grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-content: space-evenly;
+        
+    }
+    
+  .grid figure:nth-child(3n)  {
+      grid-column: 1 / span 2;
+      
+}
+
+    .grid img{
+
+        border: 3px solid black;
+        border-radius: 70%;
+    }
+   
+}
+
+@media screen and (min-width:992px){
+
+    .grid figure:nth-child(3n){
+        grid-column: 1 / span 2;
 
 
+    }
+
+    .grid img{
+        border-radius: 0%;
+        border: none;
+    }
+
+}
 
 
 
