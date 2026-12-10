@@ -29,8 +29,8 @@ p{
 }
 
 div img{
-    width:150px;
-    height: 150px;
+    width:100%;
+    height: auto;
     display:block;
     margin:auto;
 }
